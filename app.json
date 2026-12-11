@@ -1,0 +1,56 @@
+{
+  "expo": {
+    "name": "Creator Studio AI",
+    "slug": "creator-studio-ai",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/images/icon.png",
+    "scheme": "creatorstudio",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0B0B14",
+    "splash": {
+      "image": "./assets/images/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0B0B14"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.creatorstudioai.app"
+    },
+    "android": {
+      "package": "com.creatorstudioai.app",
+      "edgeToEdgeEnabled": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundColor": "#0B0B14",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/images/favicon.png",
+      "name": "Creator Studio AI",
+      "shortName": "Studio AI",
+      "description": "Creator Studio AI helps creators write captions, hashtags, reel scripts and local ads in seven languages, then plan every post on one content calendar.",
+      "themeColor": "#0B0B14",
+      "backgroundColor": "#0B0B14"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#0B0B14",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 140
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
